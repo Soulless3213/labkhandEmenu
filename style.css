@@ -97,7 +97,7 @@ body {
 /* content box */
 
 .tab-content {
-  margin: 0 auto;
+  margin: 5rem auto;
 }
 .items {
   width: 70rem;
